@@ -1,0 +1,6 @@
+.wrap { max-width:480px; margin:0 auto; }
+.title { font-size:18px; font-weight:600; }
+.desc { color:#6b7280; margin-top:8px; }
+.actions { margin-top:12px; display:flex; gap:8px; }
+.pay { background:#10b981; color:white; padding:8px 12px; border-radius:8px; border:none; cursor:pointer; }
+.cancel { background:#e5e7eb; padding:8px 12px; border-radius:8px; border:none; cursor:pointer; }

@@ -1,0 +1,11 @@
+.page { display:flex; flex-direction:column; gap:18px; }
+.heading { font-size:20px; font-weight:600; }
+.formWrap { background:transparent; }
+.formGrid { display:grid; grid-template-columns: 1fr; gap:10px; max-width:700px; }
+.input { padding:10px; border-radius:8px; border:1px solid #e5e7eb; }
+.btnAdd { padding:10px 14px; border-radius:8px; border:none; background:#2563eb; color:white; cursor:pointer; }
+
+@media (min-width: 640px) {
+  .formGrid { grid-template-columns: repeat(3,1fr); }
+  .btnAdd { grid-column: 1 / -1; }
+}

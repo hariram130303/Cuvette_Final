@@ -1,0 +1,8 @@
+.page { display:flex; flex-direction:column; gap:18px; }
+.gridMain { display:grid; grid-template-columns: 1fr; gap:16px; }
+.left { }
+.right { display:flex; flex-direction:column; gap:12px; }
+
+@media (min-width: 1024px) {
+  .gridMain { grid-template-columns: 2fr 1fr; }
+}

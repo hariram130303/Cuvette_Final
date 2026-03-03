@@ -1,0 +1,17 @@
+.appWrap { display:flex; min-height:100vh; background:var(--bg); color:var(--text); }
+.contentWrap { flex:1; display:flex; flex-direction:column; }
+.header { background: transparent; padding: 18px 16px; }
+.headerInner { max-width:1200px; margin:0 auto; display:flex; align-items:center; justify-content:space-between; gap:12px; }
+.searchWrap { flex:1; }
+.search { width:100%; max-width:680px; padding:12px 16px; border-radius:24px; border:1px solid #e6e9e8; background:#ffffff; box-shadow: none; }
+.actions { display:flex; align-items:center; gap:12px; }
+.brand { display:flex; align-items:center; gap:10px; text-decoration:none; color:inherit; }
+.logo { width:32px; height:32px; }
+.title { font-weight:600; }
+.mainCard { max-width:1200px; margin: 12px auto; padding: 12px; flex:1; }
+.innerCard { background: #ffffff; border-radius:18px; padding:20px; box-shadow: 0 10px 30px rgba(17,24,39,0.06); min-height: 60vh; }
+.footer { text-align:center; color:var(--muted); padding:18px 0; font-size:13px; margin-top:12px; }
+@media (max-width: 900px) {
+  .search { max-width:100%; }
+  .innerCard { padding:12px; border-radius:12px; }
+}
